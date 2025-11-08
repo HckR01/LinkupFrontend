@@ -9,7 +9,7 @@ function navbar() {
   const user = useSelector((store) => store.user);
   const dispatch = useDispatch();
   const navigate = useNavigate();
-  console.log(user);
+  // console.log(user); // removed to avoid leaking user info to console
 
   //logout function
   const handelLogout = async () => {
@@ -28,7 +28,7 @@ function navbar() {
     <>
       <div className="navbar bg-base-100 shadow-sm">
         <div className="flex-1">
-          <Link to="/" className="btn btn-ghost text-xl">
+          <Link to="/feed" className="btn btn-ghost text-xl">
             Linkup🔗
           </Link>
         </div>
